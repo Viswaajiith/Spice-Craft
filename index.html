@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpiceCraft | Premium Indian Food Recipes</title>
+    <meta name="description" content="Discover authentic, luxurious Indian recipes with SpiceCraft. A modern culinary journey through India's rich heritage.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sticky Navbar -->
+    <nav id="navbar">
+        <a href="#" class="logo">Spice<span>Craft</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#chef">Chef's Special</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <a href="#" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Join Club</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="serif">The Art of <span style="color: var(--primary)">Indian</span> Flavor</h1>
+            <p>Experience the richness of authentic Indian spices crafted into modern culinary masterpieces.</p>
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search recipes, ingredients, cuisines...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="reveal">
+        <div class="section-header">
+            <div>
+                <p style="color: var(--primary); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 5px;">Cuisines</p>
+                <h2>Explore Heritage</h2>
+            </div>
+        </div>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="assets/biryani.png" alt="North Indian">
+                <div class="category-overlay">
+                    <h3>North Indian</h3>
+                    <p>Rich, creamy and flavorful</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="assets/dosa.png" alt="South Indian">
+                <div class="category-overlay">
+                    <h3>South Indian</h3>
+                    <p>Coastal and aromatic</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="assets/paneer_tikka.png" alt="Street Food">
+                <div class="category-overlay">
+                    <h3>Street Food</h3>
+                    <p>Spicy, tangy and vibrant</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="assets/hero.png" alt="Desserts">
+                <div class="category-overlay">
+                    <h3>Desserts</h3>
+                    <p>Sweet royal traditions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section id="recipes" class="reveal">
+        <div class="section-header">
+            <div>
+                <p style="color: var(--primary); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 5px;">Handpicked</p>
+                <h2>Featured Recipes</h2>
+            </div>
+            <a href="#" class="btn" style="color: var(--primary); border: 2px solid var(--primary);">View All</a>
+        </div>
+        <div class="recipe-grid" id="featured-grid">
+            <!-- Content will be injected by JS for prototype -->
+        </div>
+    </section>
+
+    <!-- Chef's Special -->
+    <section class="chef-special reveal" id="chef">
+        <div class="chef-img">
+            <img src="assets/biryani.png" alt="Chef's Special">
+        </div>
+        <div class="chef-info">
+            <span class="badge">Signature Dish</span>
+            <h2>Royal Nizam's Biryani</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; opacity: 0.8;">The crown jewel of Hyderabad, slow-cooked to perfection with premium long-grain basmati, rare Kashmiri saffron, and tender marinated spices. A recipe passed down through generations.</p>
+            <button class="btn btn-primary open-recipe" data-id="1">Explore Secret Recipe</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">Spice<span>Craft</span></a>
+                <p style="margin-top: 20px; opacity: 0.6;">Elevating the home cooking experience through curated Indian recipes, expert tips, and a community of flavor enthusiasts.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Latest Recipes</a></li>
+                    <li><a href="#">Popular Spices</a></li>
+                    <li><a href="#">Chef Tips</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Vegan Recipes</a></li>
+                    <li><a href="#">Festive Specials</a></li>
+                    <li><a href="#">30-Min Meals</a></li>
+                    <li><a href="#">Gifting Ideas</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Newsletter</h4>
+                <p style="margin-bottom: 20px; opacity: 0.6;">Join our spice club for weekly recipe inspirations.</p>
+                <div class="search-bar" style="max-width: 100%">
+                    <input type="text" placeholder="Email address" style="padding: 15px 25px; background: rgba(255,255,255,0.05);">
+                    <button class="search-btn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.4; font-size: 0.8rem;">
+            &copy; 2024 SpiceCraft. Built for the connoisseurs of flavor.
+        </div>
+    </footer>
+
+    <!-- Recipe Detail Modal -->
+    <div class="recipe-modal" id="recipe-modal">
+        <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+        <div id="modal-content">
+            <!-- Dynamically populated -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
